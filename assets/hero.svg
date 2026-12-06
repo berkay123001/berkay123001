@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-label="Berkay Hasret — AI Systems, LLM Post-Training, Security Engineering">
+  <title>Berkay Hasret — AI Systems · LLM Post-Training · Security Engineering</title>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0C0E"/>
+      <stop offset="55%" stop-color="#0F1216"/>
+      <stop offset="100%" stop-color="#14171A"/>
+    </linearGradient>
+    <radialGradient id="glow-emerald" cx="84%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#46C285" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#46C285" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="14%" cy="88%" r="44%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#46C285" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#46C285" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#46C285" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="55%" stop-color="#46C285"/>
+      <stop offset="100%" stop-color="#F0AE1C"/>
+    </linearGradient>
+    <pattern id="grid-pat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#EDECE6" stroke-opacity="0.032" stroke-width="0.75"/>
+    </pattern>
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="958" height="246" rx="14"/>
+    </clipPath>
+    <clipPath id="monitor-clip">
+      <rect x="620" y="54" width="312" height="114" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Fira Sans', 'Liberation Sans', 'DejaVu Sans', sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(1220px); }
+    }
+    @keyframes monitorSweep {
+      0% { transform: translateX(0px); opacity: 0.15; }
+      15% { opacity: 0.75; }
+      85% { opacity: 0.75; }
+      100% { transform: translateX(280px); opacity: 0.15; }
+    }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.38; }
+    }
+    @keyframes traceFlow {
+      0% { stroke-dashoffset: 360; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .scan-beam {
+      animation: scanSweep 11s linear infinite;
+    }
+    .monitor-cursor {
+      animation: monitorSweep 4.8s ease-in-out infinite;
+    }
+    .pulse-dot {
+      animation: statusPulse 2.6s ease-in-out infinite;
+    }
+    .signal-pulse {
+      stroke-dasharray: 52 308;
+      animation: traceFlow 3.8s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scan-beam,
+      .monitor-cursor,
+      .pulse-dot,
+      .signal-pulse {
+        animation: none !important;
+      }
+      .scan-beam {
+        opacity: 0;
+      }
+      .signal-pulse {
+        stroke-dasharray: none;
+        stroke-dashoffset: 0;
+        opacity: 0.72;
+      }
+    }
+  </style>
+
+  <!-- Base Frame -->
+  <g clip-path="url(#frame-clip)">
+    <rect x="1" y="1" width="958" height="246" fill="url(#bg-grad)"/>
+    <rect x="1" y="1" width="958" height="246" fill="url(#grid-pat)"/>
+    <rect x="1" y="1" width="958" height="246" fill="url(#glow-emerald)"/>
+    <rect x="1" y="1" width="958" height="246" fill="url(#glow-blue)"/>
+
+    <!-- Subtle animated telemetry sweep (off-canvas at rest) -->
+    <rect class="scan-beam" x="-140" y="38" width="120" height="145" fill="url(#scan-beam)"/>
+
+    <!-- Top telemetry strip -->
+    <rect x="1" y="1" width="958" height="37" fill="#0B0C0E" fill-opacity="0.72"/>
+    <line x1="1" y1="38" x2="959" y2="38" stroke="#222831" stroke-width="1"/>
+
+    <!-- Top-left live indicator -->
+    <circle cx="32" cy="19.5" r="7" fill="#46C285" fill-opacity="0.16" class="pulse-dot"/>
+    <circle cx="32" cy="19.5" r="3.4" fill="#46C285"/>
+    <text x="46" y="23.5" class="mono" font-size="11" letter-spacing="0.4"><tspan font-weight="600" fill="#D5D8DC">berkay123001</tspan><tspan dx="8" fill="#5A6472">//</tspan><tspan dx="8" font-size="10.5" fill="#7E8997">SYSTEMS.PROFILE</tspan></text>
+
+    <!-- Top-right coordinates -->
+    <text x="932" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#7E8997" letter-spacing="0.5">FIRAT UNIV · SOFTWARE ENG · ELAZIĞ, TR</text>
+
+    <!-- Primary Identity Block -->
+    <text x="28" y="96" class="sans" font-size="34" font-weight="700" fill="#EDECE6" letter-spacing="-0.4">Berkay Hasret</text>
+    <text x="28" y="126" class="sans" font-size="14.5" font-weight="500"><tspan fill="#46C285">AI Systems</tspan><tspan dx="8" fill="#4C5664">·</tspan><tspan dx="8" fill="#58A6FF">LLM Post-Training</tspan><tspan dx="8" fill="#4C5664">·</tspan><tspan dx="8" fill="#F0AE1C">Security Engineering</tspan></text>
+    <text x="28" y="153" class="mono" font-size="11" fill="#85909E">Calibrated fail-closed gates · graph-verified agents · responsible disclosure</text>
+
+    <!-- Right Telemetry Module -->
+    <rect x="620" y="54" width="312" height="114" rx="10" fill="#12161B" stroke="#242B35" stroke-width="1"/>
+    <g clip-path="url(#monitor-clip)">
+      <!-- Subtle horizontal baseline grid inside monitor -->
+      <line x1="636" y1="90" x2="916" y2="90" stroke="#1E252E" stroke-width="1" stroke-dasharray="2 4"/>
+      <line x1="636" y1="108" x2="916" y2="108" stroke="#1E252E" stroke-width="1"/>
+      <line x1="636" y1="126" x2="916" y2="126" stroke="#1E252E" stroke-width="1" stroke-dasharray="2 4"/>
+
+      <!-- Monitor Header -->
+      <text x="636" y="72" class="mono" font-size="9.5" font-weight="600" fill="#7E8997" letter-spacing="0.7">TELEMETRY // VERIFIED</text>
+      <rect x="842" y="61" width="74" height="15" rx="3.5" fill="#46C285" fill-opacity="0.14" stroke="#46C285" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="879" y="71.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#46C285" letter-spacing="0.4">FAIL-CLOSED</text>
+
+      <!-- Signal waveform base + animated traveling trace -->
+      <path d="M 636 108 L 670 108 L 682 96 L 693 116 L 705 88 L 716 112 L 728 108 L 778 108 L 790 94 L 802 118 L 814 90 L 826 111 L 838 108 L 878 108 L 889 98 L 901 112 L 916 108" fill="none" stroke="#2A3441" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="signal-pulse" d="M 636 108 L 670 108 L 682 96 L 693 116 L 705 88 L 716 112 L 728 108 L 778 108 L 790 94 L 802 118 L 814 90 L 826 111 L 838 108 L 878 108 L 889 98 L 901 112 L 916 108" fill="none" stroke="url(#wave-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Vertical sweeping scanline in monitor -->
+      <line class="monitor-cursor" x1="636" y1="82" x2="636" y2="128" stroke="#46C285" stroke-opacity="0.5" stroke-width="1.2"/>
+
+      <!-- Compact 3-Metric Readout -->
+      <line x1="634" y1="133" x2="918" y2="133" stroke="#1E252E" stroke-width="1"/>
+      <text x="636" y="148" class="mono" font-size="11.5" font-weight="700" fill="#46C285">37/37</text>
+      <text x="636" y="160" class="mono" font-size="8" fill="#7E8997">WITHHELD GATED</text>
+
+      <text x="738" y="148" class="mono" font-size="11.5" font-weight="700" fill="#58A6FF">8 MODELS</text>
+      <text x="738" y="160" class="mono" font-size="8" fill="#7E8997">HF APACHE-2.0</text>
+
+      <text x="836" y="148" class="mono" font-size="11.5" font-weight="700" fill="#F0AE1C">CVSS 9.8</text>
+      <text x="836" y="160" class="mono" font-size="8" fill="#7E8997">CWE-78 ACCEPTED</text>
+    </g>
+
+    <!-- Bottom Domain Indicator Pills -->
+    <line x1="28" y1="183" x2="932" y2="183" stroke="#1F2630" stroke-width="1"/>
+
+    <!-- Pill 1 -->
+    <rect x="28" y="197" width="218" height="30" rx="7" fill="#14181E" stroke="#252D38" stroke-width="1"/>
+    <circle cx="44" cy="212" r="3.5" fill="#46C285"/>
+    <text x="56" y="216" class="mono" font-size="10.5" font-weight="500" fill="#D5D8DC">LLM Post-Training &amp; FP8</text>
+
+    <!-- Pill 2 -->
+    <rect x="256" y="197" width="222" height="30" rx="7" fill="#14181E" stroke="#252D38" stroke-width="1"/>
+    <circle cx="272" cy="212" r="3.5" fill="#58A6FF"/>
+    <text x="284" y="216" class="mono" font-size="10.5" font-weight="500" fill="#D5D8DC">Multi-Agent Verification</text>
+
+    <!-- Pill 3 -->
+    <rect x="488" y="197" width="218" height="30" rx="7" fill="#14181E" stroke="#252D38" stroke-width="1"/>
+    <circle cx="504" cy="212" r="3.5" fill="#F0AE1C"/>
+    <text x="516" y="216" class="mono" font-size="10.5" font-weight="500" fill="#D5D8DC">AppSec &amp; K8s Security</text>
+
+    <!-- Pill 4 -->
+    <rect x="716" y="197" width="216" height="30" rx="7" fill="#14181E" stroke="#252D38" stroke-width="1"/>
+    <circle cx="732" cy="212" r="3.5" fill="#EDECE6"/>
+    <text x="744" y="216" class="mono" font-size="10.5" font-weight="500" fill="#D5D8DC">IEEE ISADES 2026 Author</text>
+  </g>
+
+  <!-- Crisp Outer Border (high contrast on light & dark GitHub themes) -->
+  <rect x="1" y="1" width="958" height="246" rx="14" fill="none" stroke="#2C3440" stroke-width="1.2"/>
+</svg>
