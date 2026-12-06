@@ -3,8 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://berkay123001.github.io/"><strong>Portfolio</strong></a>
-  &nbsp;&middot;&nbsp;
   <a href="https://berkay123001.github.io/turnike/"><strong>Turnike Live Console</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://huggingface.co/berkay123001"><strong>Hugging Face</strong></a>
